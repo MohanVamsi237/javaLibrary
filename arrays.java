@@ -43,5 +43,10 @@ public class arrays {
         int[] arr4=new int[5];
         Arrays.fill(arr4, 10);
         System.out.println(Arrays.toString(arr4));
+
+        //arrays clone method
+        int[] arr5 = {1, 2, 3, 4, 5};
+        int[] arr6 = arr5.clone();
+        System.out.println(Arrays.toString(arr6));
     }
 }
