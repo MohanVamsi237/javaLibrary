@@ -1,4 +1,4 @@
-import java.util.Arrays;
+import java.util.*;
 
 public class matrices{
     public static void main(String[] args) {
@@ -69,5 +69,11 @@ public class matrices{
             {2, 15}
         };
         Arrays.sort(arr, (a, b) -> a[0] - b[0]);
+
+        // list of lists to matrix
+        List<int[]> list=new ArrayList<>();
+        list.add(new int[]{1,2,3,4});
+        list.add(new int[]{1,2,3});
+        list.toArray(new int[list.size()][]);
     }
 }
