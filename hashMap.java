@@ -29,5 +29,12 @@ public class hashMap {
             }
         }
         System.out.println(map);
+
+        // loop for accessing all keys from a mapentry
+        for(int key:map.keySet()){
+            System.out.println(key);
+        }
+
+        
     }
 }
