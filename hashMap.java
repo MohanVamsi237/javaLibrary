@@ -30,11 +30,14 @@ public class hashMap {
         }
         System.out.println(map);
 
-        // loop for accessing all keys from a mapentry
+        // loop for accessing all keys from a mapEntry
         for(int key:map.keySet()){
             System.out.println(key);
         }
 
-        
+        // loop for accessing all values from a mapEntry
+        for(int val:map.values()){
+            System.out.println(val);
+        }
     }
 }
