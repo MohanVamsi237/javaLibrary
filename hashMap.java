@@ -39,5 +39,10 @@ public class hashMap {
         for(int val:map.values()){
             System.out.println(val);
         }
+
+        // loop for accessing key values as pairs from a mapEntry
+        for(Map.Entry<Integer,Integer> entry:map.entrySet()){
+            System.out.println(entry.getKey()+" "+entry.getValue());
+        }
     }
 }
